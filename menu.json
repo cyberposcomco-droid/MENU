@@ -1,0 +1,26 @@
+{
+  "🍔 Hamburguesas": [
+    {
+      "id": "ham_001",
+      "name": "Clásica", 
+      "price": 12000,
+      "img": "images/hamburguesa-clasica.jpg",
+      "icon": "🍔",
+      "description": "Jugosa carne de res, lechuga fresca, tomate y nuestra salsa especial",
+      "visible": true,
+      "stock": true
+    }
+  ],
+  "🍕 Pizzas": [
+    {
+      "id": "piz_001",
+      "name": "Margarita",
+      "price": 15000,
+      "img": "images/pizza-margarita.jpg", 
+      "icon": "🍕",
+      "description": "Salsa de tomate, mozzarella fresca, albahaca y aceite de oliva",
+      "visible": true,
+      "stock": true
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delifood - Menú Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Logo" class="logo" onerror="this.style.display='none'">
+            <h1 class="restaurant-name">Delifood</h1>
+        </div>
+        <div class="cart-container" onclick="showCart()">
+            <div class="cart-icon">🛒</div>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido a Delifood</h1>
+            <p class="hero-subtitle">Los mejores sabores a domicilio</p>
+        </div>
+    </section>
+
+    <!-- Menu Container -->
+    <main class="menu-container">
+        <div id="menu">
+            <!-- El menú se cargará dinámicamente desde
